@@ -28,11 +28,11 @@ Siguiendo los requerimientos técnicos, se ejecutaron las siguientes fases:
 
 ## 📸 Evidencias de Implementación
 Para validar la correcta ejecución de los comandos, se presentan las siguientes capturas:
-![Historial de Commits](historial.png)
+![Historial de Commits](Historial.png)
 ![Resultado de Subida](Resultado.png)
 
 ### 📜 Registro de Actividad (Git Log)
-![Historial de Commits](historial.png)
+![Historial de Commits](Historial.png)
 *Muestra el identificador único (hash), autor y fecha de los cambios realizados.*
 
 ### ☁️ Sincronización Exitosa (Git Push)
