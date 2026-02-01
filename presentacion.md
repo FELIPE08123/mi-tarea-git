@@ -25,21 +25,19 @@ Siguiendo los requerimientos técnicos, se ejecutaron las siguientes fases:
 4. **Conexión y Sincronización Remota:** Se vinculó el repositorio local con un servidor en la nube mediante `git remote add origin`, asegurando la integridad de los datos fuera del entorno local.
 
 ---
-
 ## 📸 Evidencias de Implementación
-Para validar la correcta ejecución de los comandos, se presentan las siguientes capturas:
-![Historial de Commits](Historial.png)
-![Resultado de Subida](Resultado.png)
 
-### 📜 Registro de Actividad (Git Log)
-![Historial de Commits](Historial.png)
-*Muestra el identificador único (hash), autor y fecha de los cambios realizados.*
+### ⚙️ Configuración inicial
+![Configuración](Configuracion.png)
 
-### ☁️ Sincronización Exitosa (Git Push)
-![Resultado de Subida](resultado.png)
-*Confirmación de la transferencia de datos al repositorio remoto mediante Token de Acceso Personal (PAT).*
+### 📂 Estado de los archivos (Verde)
+![Estado](Estado.png)
 
----
+### 📜 Historial de Commits
+![Historial](Historial.png)
+
+### ☁️ Sincronización Exitosa
+![Resultado](Resultado.png)
 
 ## 🛠️ Matriz de Comandos Técnicos
 | Fase | Comando | Utilidad en el Proyecto |
